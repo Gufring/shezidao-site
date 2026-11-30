@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /n/
 Sitemap: https://shezidao.com.tw/sitemap.xml
