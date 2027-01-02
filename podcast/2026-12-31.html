@@ -103,8 +103,14 @@ h1,h2,h3{text-wrap:balance}
     <li><a href="https://player.soundon.fm/p/cfa15644-1c1b-4593-857e-0a8934eb5207/episodes/5d8b8586-19d6-4d25-9427-1cad14b16d41" target="_blank" rel="noopener">SoundOn 單集頁</a></li>
     <li><a href="https://player.soundon.fm/p/cfa15644-1c1b-4593-857e-0a8934eb5207" target="_blank" rel="noopener">訂閱 SoundOn 節目</a></li>
     <li><a href="https://open.spotify.com/episode/1gfBUFP6qYEraga2kiUUMX?openExternalBrowser=1" target="_blank" rel="noopener">在 Spotify 收聽</a></li>
-    <li><a class="full" href="https://shezidao.com.tw/issues/2026-12-30.html">看 12/30 完整晨報</a></li>
+    <li><a class="full" id="issuebtn" href="https://shezidao.com.tw/issues/2026-12-31.html">看 12/31 完整晨報</a></li>
   </ul>
+  <p class="fromissue" style="margin:0;font-size:.9rem;color:#DADCF0">本集內容選自 <a style="color:#fff;font-weight:700" href="https://shezidao.com.tw/issues/2026-12-30.html">12/30 晨報</a></p>
+  <script>(function(){var a=document.getElementById('issuebtn');if(!a||!window.fetch)return;
+  var day='2026-12-31',t=new Date(Date.now()+288e5).toISOString().slice(0,10),n=0;
+  function set(ok){a.href='../issues/'+(ok?day:'2026-12-30')+'.html';a.textContent=ok?(t===day?'看今天 12/31 完整晨報':'看 12/31 完整晨報'):'看 12/30 完整晨報';}
+  function chk(){fetch('../issues/'+day+'.html?c='+Date.now(),{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)set(true);else if(r.status===404){set(false);if(n++<60)setTimeout(chk,60000);}}).catch(function(){});}
+  chk();})();</script>
 </section>
 
 <div class="tools">
